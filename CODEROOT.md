@@ -64,14 +64,3 @@ npx -p @coderoot-eth/verify@0.1.1 coderoot verify --lockfile package-lock.json
 A person with approval rights revokes the release in the CodeRoot queue, with a passkey. CodeRoot
 revokes its attestation on EAS. The next check of those bytes reads `revoked` and fails with exit 1,
 wherever it runs. To recover, pin the previous approved version: its bytes still read `verified`.
-
-## Gas
-
-The publisher pays no gas: CodeRoot's attester writes the attestation. Measured on Base Sepolia for
-2.10.0-demo.1:
-
-| transaction | gas | fee on Base Sepolia |
-|---|--:|--:|
-| [attest the release](https://sepolia.basescan.org/tx/0xcdad0791fbbaebf1bdb67fca255440122e2aae645894c02d4db8e69def1f00b9) (one record) | 900,889 | 0.0000135 ETH |
-
-Fees on Base mainnet depend on its gas price at the time.
