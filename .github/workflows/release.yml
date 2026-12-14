@@ -85,9 +85,9 @@ jobs:
         env:
           EXPECTED: ${{ needs.pack.outputs.sha256 }}
         run: '[ "$(sha256sum package.tgz | cut -d" " -f1)" = "$EXPECTED" ] || { echo "digest mismatch"; exit 1; }'
-      # A -demo.N version is a prerelease, which npm publishes only with an explicit tag.
+      # A -demo.N version is a prerelease, published under the demo tag so latest stays on a version that verifies.
       - name: Publish with provenance
-        run: npm publish package.tgz --registry https://registry.npmjs.org/ --access public --provenance --ignore-scripts --tag latest
+        run: npm publish package.tgz --registry https://registry.npmjs.org/ --access public --provenance --ignore-scripts --tag demo
 
   submit:
     needs: [pack, publish]
