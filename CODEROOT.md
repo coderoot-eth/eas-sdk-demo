@@ -2,7 +2,7 @@
 
 This copy of the SDK is released through CodeRoot. Each version is published to npm with
 provenance and then waits in the CodeRoot queue. A person approves it there with a passkey, and
-CodeRoot attests its exact bytes on EAS on Base Sepolia. A build that depends on the package checks
+CodeRoot attests its exact bytes on EAS on Base mainnet. A build that depends on the package checks
 those bytes before it installs them. A revoke in the queue makes the next check fail.
 
 ## Adopting it
