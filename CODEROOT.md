@@ -34,13 +34,13 @@ A consumer checks the bytes it is about to install, never the name and version a
 in CI before `npm ci`:
 
 ```yaml
-- uses: coderoot-eth/action@4367129c8915b9f6733044cb02d5a5adf8e301b3 # v1.2.0
+- uses: coderoot-eth/action@4ff66a475c88f2828ae530abb985e714c9b23cb7 # v1.2.1
   with:
     mode: verify
     hash: sha512:<the package's integrity from package-lock.json, as hex>
     fail-open: "false"
     fail-on: unregistered
-- uses: coderoot-eth/action@4367129c8915b9f6733044cb02d5a5adf8e301b3 # v1.2.0
+- uses: coderoot-eth/action@4ff66a475c88f2828ae530abb985e714c9b23cb7 # v1.2.1
   with:
     mode: check
     lockfile: package-lock.json
